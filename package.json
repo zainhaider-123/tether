@@ -8,11 +8,11 @@
   },
   "main": "dist/index.js",
   "scripts": {
-    "build": "node init && npm run build:tsc && npm run build:copy",
-    "build:tsc": "node init && tsc",
-    "build:copy": "node init && cp bin/tether.js dist/",
-    "dev": "node init && npm run build && npm uninstall -g tether --force && npm install -g .",
-    "start": "node init && node bin/tether.js",
+    "build": "npm run build:tsc && npm run build:copy",
+    "build:tsc": "tsc",
+    "build:copy": "cp bin/tether.js dist/",
+    "dev": "npm run build && npm uninstall -g tether --force && npm install -g .",
+    "start": "node bin/tether.js",
     "typecheck": "tsc --noEmit",
     "lint": "tsc --noEmit"
   },
